@@ -1,0 +1,15 @@
+[init]
+	defaultBranch = master
+[commit]
+	gpgsign = true
+[tag]
+	gpgSign = true
+
+[includeIf "gitdir:~/Code/github/"]
+	path = "~/.config/git/.gitconfig-cuken"
+
+[includeIf "hasconfig:remote.*.url:git@github.com:aainternal/**"]
+	path = "~/.config/git/.gitconfig-aa"
+
+[includeIf "hasconfig:remote.*.url:git@github.com:cuken/**"]
+	path = "~/.config/git/.gitconfig-cuken"

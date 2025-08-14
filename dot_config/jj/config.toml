@@ -1,0 +1,9 @@
+[user]
+name = "cuken"
+email = "cuken@cuken.dev"
+
+[[--scope]]
+--when.repositories = ["~/Code/github/aainternal"]
+[--scope.user]
+name = "Colin Uken"
+email = "colin.uken@aa.com"
